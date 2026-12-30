@@ -1,0 +1,37 @@
+# ---- Python ----
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Secrets / local env ----
+.env
+.env.local
+*.key
+*.pem
+
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- Demo artifacts (not code) ----
+demo.sh
+*.cast
+*.gif
+*.mp4
+*.mov
+*.drawio
+*.drawio.bkp
